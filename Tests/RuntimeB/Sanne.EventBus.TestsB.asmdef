@@ -1,0 +1,13 @@
+{
+    "name": "Sanne.EventBus.TestsB",
+    "references": [
+        "Sanne.EventBus",
+        "Unity.Collections"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}

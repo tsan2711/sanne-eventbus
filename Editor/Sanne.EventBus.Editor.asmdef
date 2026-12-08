@@ -1,0 +1,10 @@
+{
+    "name": "Sanne.EventBus.Editor",
+    "references": [
+        "Sanne.EventBus"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

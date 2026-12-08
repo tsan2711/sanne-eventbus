@@ -1,0 +1,18 @@
+<!--
+  IL2CPP managed stripping removes custom attributes whose type it believes is unused. Two of ours
+  are read by REFLECTION at runtime, not by generated code:
+
+    ListenerOrderCache  -> [ListenerOrder(n)]   (EventBus.cs / ListenerOrderCache.cs)
+    EventBus<T>.AddModifier -> [EventModifier(n)]
+
+  If either is stripped, the reflection call returns nothing and the order silently falls back to 0.
+  Listeners and modifiers then run in registration order instead of the declared order — no
+  exception, no log, and only in a stripped release build. That is the exact failure mode this
+  package works to eliminate everywhere else, so the attribute types are pinned here.
+-->
+<linker>
+  <assembly fullname="Sanne.EventBus">
+    <type fullname="Sanne.EventBus.ListenerOrderAttribute" preserve="all" />
+    <type fullname="Sanne.EventBus.EventModifierAttribute" preserve="all" />
+  </assembly>
+</linker>

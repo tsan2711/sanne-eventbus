@@ -1,0 +1,8 @@
+{
+    "name": "Sanne.EventBus.Samples.Basic",
+    "rootNamespace": "Sanne.Samples.Basic",
+    "references": [
+        "Sanne.EventBus"
+    ],
+    "autoReferenced": false
+}

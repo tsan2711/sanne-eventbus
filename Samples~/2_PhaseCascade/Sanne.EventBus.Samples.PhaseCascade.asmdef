@@ -1,0 +1,16 @@
+{
+    "name": "Sanne.EventBus.Samples.PhaseCascade",
+    "rootNamespace": "Sample",
+    "references": [
+        "Sanne.EventBus"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

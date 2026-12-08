@@ -1,0 +1,9 @@
+{
+    "name": "Sanne.EventBus.Samples.JobProducer",
+    "rootNamespace": "Sanne.Samples.JobProducer",
+    "references": [
+        "Sanne.EventBus",
+        "Unity.Collections"
+    ],
+    "autoReferenced": false
+}

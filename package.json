@@ -1,0 +1,48 @@
+{
+    "name": "com.sanne.eventbus",
+    "version": "2.0.0-beta.5",
+    "displayName": "Sanne Event Bus",
+    "description": "Deterministic event bus for Unity. Queued events flushed at fixed PlayerLoop points, ordered by phases across all assemblies; same-frame cascades; modifiers; Burst job producers; compile-time diagnostics (SEB) from a bundled Roslyn analyzer + source generator.",
+    "unity": "6000.0",
+    "documentationUrl": "https://github.com/tsan2711/sanne-eventbus/blob/main/README.md",
+    "changelogUrl": "https://github.com/tsan2711/sanne-eventbus/blob/main/CHANGELOG.md",
+    "licensesUrl": "https://github.com/tsan2711/sanne-eventbus/blob/main/LICENSE.md",
+    "dependencies": {
+        "com.unity.collections": "2.5.1"
+    },
+    "keywords": [
+        "eventbus",
+        "events",
+        "deterministic",
+        "sourcegenerator",
+        "analyzer",
+        "jobs"
+    ],
+    "author": {
+        "name": "Sanne",
+        "email": "",
+        "url": ""
+    },
+    "samples": [
+        {
+            "displayName": "1. Basic",
+            "description": "Tier 0: [Event] struct, Events.X.Publish, Subscribe/Unsubscribe, OnEvent(in T). No phases.",
+            "path": "Samples~/1_Basic"
+        },
+        {
+            "displayName": "2. Phase Cascade",
+            "description": "Tier 1: bullet-game demo - combat resolves before score/state via a phase set; full reaction chain in one frame.",
+            "path": "Samples~/2_PhaseCascade"
+        },
+        {
+            "displayName": "3. Damage Pipeline",
+            "description": "Tier 2: shield -> armor -> health through ordered IEventModifier chain.",
+            "path": "Samples~/3_DamagePipeline"
+        },
+        {
+            "displayName": "4. Job Producer",
+            "description": "Tier 3: Native event published from an IJobParallelFor via AsParallelWriter + ScheduleProducer.",
+            "path": "Samples~/4_JobProducer"
+        }
+    ]
+}

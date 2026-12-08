@@ -1,0 +1,8 @@
+{
+    "name": "Sanne.EventBus.Samples.DamagePipeline",
+    "rootNamespace": "Sanne.Samples.DamagePipeline",
+    "references": [
+        "Sanne.EventBus"
+    ],
+    "autoReferenced": false
+}
